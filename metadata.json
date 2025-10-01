@@ -1,0 +1,5 @@
+{
+  "name": "Student Absence Tracker",
+  "description": "An application for school staff to log in, register, and track student absences. It provides a clean interface to view students and record their days off with reasons.",
+  "requestFramePermissions": []
+}
